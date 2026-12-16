@@ -41,6 +41,13 @@ stylesheets: [
     },
   ],
   
+  scripts: [
+			{
+			src: '/js/video-popup.js',
+			defer: true,
+			},
+			],
+  
   presets: [
     [
       '@docusaurus/preset-classic',
