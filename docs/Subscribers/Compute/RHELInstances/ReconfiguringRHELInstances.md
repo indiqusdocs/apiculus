@@ -2,7 +2,6 @@
 sidebar_position: 9
 ---
 # Reconfiguring RHEL Instances
-
 To view available reconfiguration options, navigate to [RHEL Instances](AboutRHELInstances.md) and access the **Reconfigure** tab.
 
 A RHEL Instance on Apiculus can be reconfigured in the following ways:

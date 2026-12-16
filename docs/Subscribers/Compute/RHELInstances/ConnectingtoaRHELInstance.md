@@ -2,11 +2,9 @@
 sidebar_position: 2
 ---
 # Connecting to a RHEL Instance
-
 You can connect to RHEL Instances via SSH sessions using passwords (less secure) or [SSH key pairs](/docs/Subscribers/ToolsandUtilities/ManagingSSHKeysandKeyPairs) (most secure)
 
 ## Connecting from a Windows Machine
-
 To connect to your RHEL Instance from a Windows machine, you will need to use an application called PuTTy, an SSH client.
 
 1. [Download and install PuTTy.](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
@@ -20,13 +18,12 @@ To connect to your RHEL Instance from a Windows machine, you will need to use an
 You are now connected to your Instance.
 
 ## Connecting from a macOS or Linux Machine
-
 1. Open any terminal program.
-2. Enter the following command into the terminal. Make sure you replace `your_private_key` with the filename of your private key; `your_instance_ip` with the IP address of your Instance; and `username` with the default root user name (**root**).
+2. Enter the following command into the terminal. Make sure you replace `your_private_key` with the filename of your private key; `your_instance_ip` with the IP address of your Instance; and `username` with the default root username (**root**).
 	```
 	ssh -i ~/.ssh/<your_private_key> <username>@<your_instance_ip>
 	```
-3. When prompted, allow connection to the host by typing **yes**, then press **Enter**.
+3. When prompted, allow the connection to the host by typing **yes**, then press **Enter**.
 	```
 	The authenticity of host 'myhost.ext (212.47.206.34)' can't be established.  
 	RSA key fingerprint is 4f:ba:65:cf:14:64:a7:1e:b6:07:7c:00:71:95:21:fa.
