@@ -4,7 +4,6 @@ sidebar_position: 5
 # Viewing Graphs and Utilisation of Windows Instances
 
 ## Graphs (Real-time)
-
 To view the available graphs and monitor the instance in real-time, navigate to [Windows Instances Screen](AboutWindowsInstances), select a Windows Instance, and access the **Graphs** tab.
 
 You can use these graphs to understand Instance utilisation patterns and create custom alerts.

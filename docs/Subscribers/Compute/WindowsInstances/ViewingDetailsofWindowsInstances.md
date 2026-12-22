@@ -2,7 +2,6 @@
 sidebar_position: 4
 ---
 # Viewing Details of Windows Instances
-
 To view the details of Windows Instances, navigate to [Operating Windows Instances](AboutWindowsInstances), select a Windows Instance and access the **Overview** tab.
 
 1. Configuration and Availability
