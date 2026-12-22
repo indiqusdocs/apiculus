@@ -3,7 +3,7 @@ sidebar_position: 1
 ---
 # About Load Balancer Instances
 
-The Apiculus Load Balancer Instances (LBI) Service allows Cloud Console users to create load balancer appliances, which are Linux Instances pre-loaded with a [Citrix NetScaler VPX](https://www.netscaler.com/platform/vpx-virtual-machine) image. LBI can be used with VPC networks to [achieve various traffic management features](/docs/ServicesandSystemRequirements/LoadBalancerInstances/About) that are not possible using the standard VPC-based load balancing.
+The Apiculus Load Balancer Instances (LBI) Service allows Cloud Console users to create load balancer appliances, which are Linux Instances pre-loaded with a [Citrix NetScaler VPX](https://www.netscaler.com/platform/vpx-virtual-machine) image. LBI can be used with VPC networks to [achieve various traffic management features](/docs/ServiceProviders/ServicesandSystemRequirements/LoadBalancerInstances/About) that are not possible using the standard VPC-based load balancing.
 
 ## Public Load Balancer
 A Public Load Balancer is used to manage traffic that comes from the internet. It comprises a public IP address, allowing users or external systems to access your application from outside your network.
