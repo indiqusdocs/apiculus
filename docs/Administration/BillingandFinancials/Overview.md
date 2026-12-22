@@ -2,7 +2,6 @@
 sidebar_position: 1
 ---
 # Overview
-
 The Billing and Financials section is designed to give complete details of the Apiculus billing system. This section gives administrators of Apiculus complete access to customers’ billing records, invoices, transactions, and other financial items supported on Apiculus.
 
 :::note
@@ -10,7 +9,6 @@ All sections allow downloading of data as a .csv file.
 :::
 
 ## Subscriptions
-
 This section shows records of all customers’ subscriptions. A subscription is created whenever a resource is purchased (or service is activated) on the Apiculus Cloud Console.
 
 Available actions:
@@ -38,7 +36,6 @@ The invoice template is customisable via a support request to the Apiculus (By Y
 :::
 
 ## Credit Notes
-
 Unlike invoices that are generated automatically, a credit note is a supplementary invoice that needs to be manually created. The Credit Notes section lists all such manually created supplementary invoices, along with offering a way for admins to create these credit notes.
 
 Available actions:

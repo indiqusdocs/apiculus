@@ -2,7 +2,6 @@
 sidebar_position: 3
 ---
 # Overview
-
 To view the below details, navigate to [RHEL Instance](AboutRHELInstances.md) and select a RHEL Instance and access the **Overview** tab.
 - [Configuration and Availability](#configuration-and-availability)
 - [Internal Information](#internal-information)

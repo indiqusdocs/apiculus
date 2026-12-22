@@ -2,7 +2,6 @@
 sidebar_position: 8
 ---
 # Networking Management on Windows Instances
-
 To view the networks that a particular Instance is attached to, navigate to the [Windows Instances Screen](AboutWindowsInstances), select a Windows Instance, and access the **Networking** tab.
 
 ![Networking Management](img/NetworkingManagement.png)

@@ -7,7 +7,7 @@ To view the configured alerts or configure new ones, navigate to the [Operating 
 
 Alerts get triggered whenever a configured condition is met. You can create multiple alerts on an instance. Alerts are sent to recipients that you can define and manage.
 
-You can configure alerts for instances running on the Apiculus. You can define alerts for Instances and configure the email recipients for these alerts using a straightforward and easy-to-use interface.
+You can configure alerts for instances running on Apiculus. You can define alerts for Instances and configure the email recipients for these alerts using a straightforward and easy-to-use interface.
 
 ## Instance Alerts
 
@@ -29,7 +29,7 @@ To create or add alerts, click the **Create Alert** button. The following wind
 To create an alert, provide the following details:
 
 - **Name** - Provide the name for your alert.
-- **Choose Parameter** - This option allows you to define what parameter needs to be monitored to trigger the alert email. Apiculus Cloud supports CPU, RAM, Disk, 1-min Load Average, 5-min Load Average, 15-min Load Average parameters.
+- **Choose Parameter** - This option allows you to define which parameter needs to be monitored to trigger the alert email. Apiculus Cloud supports CPU, RAM, Disk, 1-min Load Average, 5-min Load Average, and 15-min Load Average parameters.
 - **Trigger when** - This set of options lets you define whether to trigger above or below a custom value.
 - **Reading duration** - This option lets you define the breach window, that is, the duration for which the breach must be consistent to trigger the alert email.
 - **Add Recipients** - This option lets you add recipients from the dropdown.
@@ -46,7 +46,7 @@ You can delete the existing email IDs and add other email IDs by following these
 ![Configuring Alerts on Linux Instances](img/managealert.png)
 
 :::note
-All the recipients will receive all the setup alerts. If no email ID is  added, no email will be sent for the already configured alerts.
+All the recipients will receive all the setup alerts. If no email ID is added, no email will be sent for the already configured alerts.
 :::
 
 

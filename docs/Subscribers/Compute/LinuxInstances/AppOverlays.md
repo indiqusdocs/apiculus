@@ -33,13 +33,13 @@ The following sections list the instructions to verify/login into DB application
 	- To open the MongoDB shell and to authenticate, type the following command: <br/>
 	     `mongosh -u admin -p your_password_here --authenticationDatabase admin`
 
-For more information about creating database and collection, refer [MongoDB documentation](https://www.mongodb.com/docs/).
+For more information about creating databases and collections, refer [MongoDB documentation](https://www.mongodb.com/docs/).
 
 ## MySQL
 
  To set up and log into MySQL, follow these steps:
  
-1. To log into MySQL, type:
+1. To log in to MySQL, type:
     `sudo mysql`
 2. To set a password for the Root User, use the following command:<br/>
 	`ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'your_password_here';`
@@ -55,7 +55,7 @@ For more information, refer [MySQL documentation](https://dev.mysql.com/doc/).
  
  To set up and log into PostgreSQL, follow these steps:
  
-1. To log into PostgreSQL, switch to the postgres user and then access the PostgreSQL prompt:
+1. To log in to PostgreSQL, switch to the postgres user and then access the PostgreSQL prompt:
 	`sudo -i -u postgres`
 2. To access the PostgreSQL prompt, type `psql`.
 3. To set a password for the postgres user, run the following command: <br/>
@@ -133,6 +133,6 @@ Kibana is optional but highly recommended for managing and visualizing Elasticse
 		`elasticsearch.password: "your_password_here"`
 	3. Start Kibana and type:<br/>
 		`sudo systemctl start kibana && sudo systemctl enable kibana`
-	4. To access the Kibana, navigate to http://localhost:5601 in your web browser and log in with the elastic user credentials.
+	4. To access Kibana, navigate to http://localhost:5601 in your web browser and log in with the elastic user credentials.
 
-For more information, refer the following links: [Elasticsearch documentation](https://www.elastic.co/docs), [Elasticsearch Guide](https://www.elastic.co/guide/en/kibana/current/index.html).
+For more information, refer to the following links: [Elasticsearch documentation](https://www.elastic.co/docs), [Elasticsearch Guide](https://www.elastic.co/guide/en/kibana/current/index.html).

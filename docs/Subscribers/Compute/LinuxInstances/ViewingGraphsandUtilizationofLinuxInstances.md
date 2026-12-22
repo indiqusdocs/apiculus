@@ -4,7 +4,6 @@ sidebar_position: 4
 # Viewing Graphs and Utilization of Linux Instances
 
 ## Graphs (Real-time)
-
 To view the available graphs and monitor the instance in real-time, navigate to  [Operating Linux Instances](AboutLinuxInstances.md), select a Linux Instance and access the **Graphs** tab.
 
 You can use these graphs to understand Instance utilisation patterns and create custom alerts.
@@ -19,7 +18,6 @@ The following graphs are available on a 24-hour time-scale graph with a 30-day t
 ![Viewing Graphs and Utilization of Linux Instances](img/ViewingGraphs.png)
 
 ## Utilisation (Historical)
-
 To view historical usage across supported parameters, navigate to [Operating Linux Instances](AboutLinuxInstances.md), select a Linux Instance and access the **Utilisation** tab.
 
 The Utillisation table shows a historical date-wise details of daily maximum, minimum, and average readings for all parameters. The utilisation report is downloadable as a .csv file. 
