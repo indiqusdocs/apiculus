@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/ServiceProviders/Administration/SubscribersandAccounts/CreatingandUpdatingSubscriberAccounts.md",
+                "file": "docs/ServiceProviders/Administration/ManagingQuickPlans/AddingQuickPlanstoaCatalogue.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CreatingandUpdatingSubscriberAccounts"
+              "title": "AddingQuickPlanstoaCatalogue"
             }
           }
         ]
@@ -167,8 +167,11 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "ef7415b37c790712",
+  "active": "1bfdeb7bdae879f2",
   "lastOpenFiles": [
+    "docs/ServiceProviders/Administration/ManagingQuickPlans/img/Quickplans14.png",
+    "docs/ServiceProviders/Administration/ManagingQuickPlans/AddingQuickPlanstoaCatalogue.md",
+    "docs/ServiceProviders/Administration/SubscribersandAccounts/CreatingandUpdatingSubscriberAccounts.md",
     "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Networking services/ConfiguringVirtualPrivateClouds/index.html",
     "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Networking services/ConfiguringVirtualFirewallInstances/index.html",
     "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Storage/ConfiguringBlockVolumes/index.html",
@@ -179,7 +182,6 @@
     "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Compute/ConfiguringWindowsInstances/index.html",
     "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Storage/ConfiguringObjectStorage/index.html",
     "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Compute/ConfiguringKubernetesService/index.html",
-    "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Compute/ConfiguringLinuxInstances/index.html",
     "build/assets/images/zoneapiculus-2d3236b49c2d770baddec56f5c2b9c72.png",
     "build/assets/images/ZabbixDashboardandNMS-726fef8836244c6f0597c6e2fb84faed.png",
     "build/assets/images/WorkingwithVolumeSnapshots-bacaba26967ba54567afe3db68ca3b55.png",
@@ -189,7 +191,6 @@
     "build/assets/images/WorkingwithDiscountCodes7-33c4dd24fc7d924f4aaf8712f1989d54.png",
     "build/assets/images/WorkingwithDiscountCodes6-bf2731aaac826890535ceafe5cd4bc6e.png",
     "build/assets/images/WorkingwithDiscountCodes8-3c029b00e303846b5dbaece44344bb0c.png",
-    "build/assets/images/WorkingwithDiscountCodes5-a2f08222eff1ed6c10b602525a417464.png",
     "docs/ServiceProviders/Administration/BillingandFinancials/Overview.md",
     "docs/ServiceProviders/Administration/BillingandFinancials/ResendingCreditNotes.md",
     "docs/Subscribers/SigningUp.md",
@@ -203,7 +204,6 @@
     "docs/ServiceProviders/Components/BuildingBlocks.md",
     "docs/ServiceProviders/Administration/SupportManagement/End-to-endSupportUsingOTRS.md",
     "docs/ServiceProviders/Administration/SubscribersandAccounts/WorkingwithKYCandAccountVerification.md",
-    "docs/ServiceProviders/Administration/SubscribersandAccounts/CreatingandUpdatingSubscriberAccounts.md",
     "docs/ServiceProviders/Administration/ServicesManagement/CustomCatalogues/UpdatingPricesonCatalogues.md",
     "docs/ServiceProviders/Administration/ServicesManagement/WorkingwithDefaultServices/Overview.md",
     "docs/ServiceProviders/Administration/ServicesManagement/CustomCatalogues/EnablingorDisablingCatalogueItems.md",
@@ -214,7 +214,6 @@
     "docs/ServiceProviders/Administration/ResellerManagement/ManagingBillingforResellers.md",
     "docs/ServiceProviders/Administration/ResellerManagement/CreatingandUpdatingResellers.md",
     "docs/ServiceProviders/Administration/MarketingManagement/Overview.md",
-    "docs/ServiceProviders/Administration/BillingandFinancials/RecordingTaxDeductions.md",
     "Untitled 2.canvas",
     "Untitled 1.canvas",
     "Untitled.canvas"
