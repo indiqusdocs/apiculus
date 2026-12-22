@@ -3,7 +3,7 @@ import React from 'react';
 const FeatureList = [
   {
     title: 'Service Providers',
-    link: '/docs/intro',
+    link: '/docs/ServiceProviders/intro',
     description: 'Click here to read the documents that offer guidance on platform setup, user management, billing, customer support, etc.',
   },
   {
@@ -11,9 +11,10 @@ const FeatureList = [
     link: '/docs/Subscribers/intro',
     description: 'Click here to access detailed documentation on all services supported and deliverable via the Apiculus CloudConsole.',
   },
+  
   {
     title: 'Release Notes',
-    link: '/docs/category/release-notes',
+    link: '/docs/ReleaseNotes/Ver2630',
     description: 'Click here to learn about the new features, enhancements, known issues, and bugs in all the releases till date.',
   },
 ];

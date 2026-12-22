@@ -4,68 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "eafcffcf36d51c74",
+        "id": "3cc464b6eebd01d5",
         "type": "tabs",
         "children": [
           {
-            "id": "7e3a3eb498df57d5",
+            "id": "1bfdeb7bdae879f2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/Subscribers/Networking/LoadBalancerInstances/ViewingLoadBalancerInstanceDetails.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "ViewingLoadBalancerInstanceDetails"
-            }
-          },
-          {
-            "id": "a29039866dfc3a6c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "docs/Subscribers/Networking/LoadBalancerInstances/ViewingLoadBalancerInstanceDetails.md",
+                "file": "docs/ServiceProviders/Administration/SubscribersandAccounts/CreatingandUpdatingSubscriberAccounts.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ViewingLoadBalancerInstanceDetails"
-            }
-          },
-          {
-            "id": "7007b6dddf2fa157",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "docs/Subscribers/AccessCentral.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AccessCentral"
-            }
-          },
-          {
-            "id": "9565ada841793f05",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "docs/Subscribers/Compute/WindowsInstances/WorkingwithWindowsInstanceSnapshots.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "WorkingwithWindowsInstanceSnapshots"
+              "title": "CreatingandUpdatingSubscriberAccounts"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -124,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 292.16668701171875
+    "width": 525.5
   },
   "right": {
     "id": "d1303f5c52f5e51b",
@@ -211,54 +167,54 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "9565ada841793f05",
+  "active": "ef7415b37c790712",
   "lastOpenFiles": [
-    "docs/Subscribers/Compute/WindowsInstances/WindowsInstanceOperations.md",
-    "docs/Subscribers/Compute/WindowsInstances/VolumeManagementwithWindowsInstances.md",
-    "docs/Subscribers/Compute/WindowsInstances/ViewingGraphsandUtilisationofWindowsInstances.md",
-    "docs/Subscribers/Compute/WindowsInstances/ViewingDetailsofWindowsInstances.md",
-    "docs/Subscribers/Compute/WindowsInstances/ReconfiguringWindowsInstances.md",
-    "docs/Subscribers/Compute/WindowsInstances/Protection.md",
-    "docs/Subscribers/Compute/WindowsInstances/NetworkingManagementonWindowsInstances.md",
-    "docs/Subscribers/Compute/WindowsInstances/ConnectingtoaWindowsInstance.md",
-    "docs/Subscribers/Compute/WindowsInstances/ConfiguringAlertsonWindowsInstances.md",
-    "docs/Subscribers/Compute/WindowsInstances/AboutWindowsInstances.md",
-    "docs/Subscribers/Compute/RHELInstances/WorkingwithSnapshots.md",
-    "docs/Subscribers/Compute/RHELInstances/VolumeManagement.md",
-    "docs/Subscribers/Compute/RHELInstances/ViewingRHELInstances.md",
-    "docs/Subscribers/Compute/RHELInstances/ViewingGraphsandUtilization.md",
-    "docs/Subscribers/Compute/RHELInstances/RHELInstanceOperations.md",
-    "docs/Subscribers/Compute/RHELInstances/ReconfiguringRHELInstances.md",
-    "docs/Subscribers/Compute/RHELInstances/ProtectingRHELInstances.md",
-    "docs/Subscribers/Compute/RHELInstances/Overview.md",
-    "docs/Subscribers/Compute/RHELInstances/NetworkingManagement.md",
-    "docs/Subscribers/Compute/RHELInstances/CreatingRHELInstances.md",
-    "docs/Subscribers/Compute/RHELInstances/ConnectingtoaRHELInstance.md",
-    "docs/Subscribers/Compute/RHELInstances/ConfiguringAlerts.md",
-    "docs/Subscribers/Compute/RHELInstances/AboutRHELInstances.md",
-    "docs/Subscribers/Compute/LinuxInstances/WorkingwithLinuxInstanceSnapshots.md",
-    "docs/Subscribers/Compute/LinuxInstances/VolumeManagement.md",
-    "docs/Subscribers/Compute/LinuxInstances/ViewingGraphsandUtilizationofLinuxInstances.md",
-    "build/docs/Administration/ServicesManagement/Working with Default Services/Configuring Services/Storage/ConfiguringBlockVolumes/index.html",
-    "build/docs/Administration/ServicesManagement/Working with Default Services/Configuring Services/Networking services/ConfiguringVirtualPrivateClouds/index.html",
-    "build/docs/Administration/ServicesManagement/Working with Default Services/Configuring Services/Storage/ConfiguringObjectStorage/index.html",
-    "build/docs/Administration/ServicesManagement/Working with Default Services/Configuring Services/Compute/ConfiguringLinuxInstances/index.html",
-    "build/docs/Administration/ServicesManagement/Working with Default Services/Configuring Services/Compute/ConfiguringWindowsInstances/index.html",
-    "build/docs/Administration/ServicesManagement/Working with Default Services/Configuring Services/Networking services/ConfiguringVirtualFirewallInstances/index.html",
-    "build/docs/Administration/ServicesManagement/Working with Default Services/Configuring Services/Networking services/ConfiguringLoadBalancerInstances/index.html",
-    "build/docs/Administration/ServicesManagement/Working with Default Services/Configuring Services/Networking services/ConfiguringIPv4Addresses/index.html",
-    "build/docs/Administration/ServicesManagement/Working with Default Services/Configuring Services/Networking services/ConfiguringDNSManagement/index.html",
-    "build/docs/Administration/ServicesManagement/Working with Default Services/Configuring Services/Compute/ConfiguringRHELInstances/index.html",
-    "docs/Subscribers/Networking/NATGateways/img/Stoping1.png",
+    "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Networking services/ConfiguringVirtualPrivateClouds/index.html",
+    "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Networking services/ConfiguringVirtualFirewallInstances/index.html",
+    "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Storage/ConfiguringBlockVolumes/index.html",
+    "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Networking services/ConfiguringLoadBalancerInstances/index.html",
+    "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Networking services/ConfiguringIPv4Addresses/index.html",
+    "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Compute/ConfiguringRHELInstances/index.html",
+    "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Networking services/ConfiguringDNSManagement/index.html",
+    "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Compute/ConfiguringWindowsInstances/index.html",
+    "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Storage/ConfiguringObjectStorage/index.html",
+    "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Compute/ConfiguringKubernetesService/index.html",
+    "build/docs/ServiceProviders/Administration/ServicesManagement/Working with Default Services/Configuring Services/Compute/ConfiguringLinuxInstances/index.html",
     "build/assets/images/zoneapiculus-2d3236b49c2d770baddec56f5c2b9c72.png",
     "build/assets/images/ZabbixDashboardandNMS-726fef8836244c6f0597c6e2fb84faed.png",
     "build/assets/images/WorkingwithVolumeSnapshots-bacaba26967ba54567afe3db68ca3b55.png",
     "build/assets/images/WorkingwithInstanceVolumes2-7a3b1ff40c587f99de07ffcf62369ccb.png",
     "build/assets/images/WorkingwithInstanceVolumes1-12b7c2dac49eba1e5eeca32f65c69852.png",
     "build/assets/images/WorkingwithDiscountCodes9-20fc6541fdd4044d0bd5b2d91359a32f.png",
-    "build/assets/images/WorkingwithDiscountCodes8-3c029b00e303846b5dbaece44344bb0c.png",
     "build/assets/images/WorkingwithDiscountCodes7-33c4dd24fc7d924f4aaf8712f1989d54.png",
     "build/assets/images/WorkingwithDiscountCodes6-bf2731aaac826890535ceafe5cd4bc6e.png",
+    "build/assets/images/WorkingwithDiscountCodes8-3c029b00e303846b5dbaece44344bb0c.png",
+    "build/assets/images/WorkingwithDiscountCodes5-a2f08222eff1ed6c10b602525a417464.png",
+    "docs/ServiceProviders/Administration/BillingandFinancials/Overview.md",
+    "docs/ServiceProviders/Administration/BillingandFinancials/ResendingCreditNotes.md",
+    "docs/Subscribers/SigningUp.md",
+    "docs/Subscribers/Networking/LoadBalancerInstances/AboutLoadBalancerInstances.md",
+    "docs/ServiceProviders/Servicecatalogue.md",
+    "docs/ServiceProviders/ResettingPassword.md",
+    "docs/ServiceProviders/LoggingIn.md",
+    "docs/ServiceProviders/GettingStarted/PlatformAdministration/ManagingSPAdminUsers.md",
+    "docs/ServiceProviders/GettingStarted/PlatformAdministration/ManagingServiceProviderProfile.md",
+    "docs/ServiceProviders/FAQs.md",
+    "docs/ServiceProviders/Components/BuildingBlocks.md",
+    "docs/ServiceProviders/Administration/SupportManagement/End-to-endSupportUsingOTRS.md",
+    "docs/ServiceProviders/Administration/SubscribersandAccounts/WorkingwithKYCandAccountVerification.md",
+    "docs/ServiceProviders/Administration/SubscribersandAccounts/CreatingandUpdatingSubscriberAccounts.md",
+    "docs/ServiceProviders/Administration/ServicesManagement/CustomCatalogues/UpdatingPricesonCatalogues.md",
+    "docs/ServiceProviders/Administration/ServicesManagement/WorkingwithDefaultServices/Overview.md",
+    "docs/ServiceProviders/Administration/ServicesManagement/CustomCatalogues/EnablingorDisablingCatalogueItems.md",
+    "docs/ServiceProviders/AboutServiceProviderAdministration/MetabaseBusinessIntelligenceDashboards/MetabaseBusinessIntelligenceDashboards.md",
+    "docs/ServiceProviders/AboutServiceProviderAdministration/ISVConsoles.md",
+    "docs/ServiceProviders/Administration/ResellerManagement/Overview.md",
+    "docs/ServiceProviders/Administration/ResellerManagement/ManagingReseller-taggedAccounts.md",
+    "docs/ServiceProviders/Administration/ResellerManagement/ManagingBillingforResellers.md",
+    "docs/ServiceProviders/Administration/ResellerManagement/CreatingandUpdatingResellers.md",
+    "docs/ServiceProviders/Administration/MarketingManagement/Overview.md",
+    "docs/ServiceProviders/Administration/BillingandFinancials/RecordingTaxDeductions.md",
     "Untitled 2.canvas",
     "Untitled 1.canvas",
     "Untitled.canvas"

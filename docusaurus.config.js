@@ -165,18 +165,22 @@ require.resolve("@easyops-cn/docusaurus-search-local"),
         },
 		
 		{
-            type: 'dropdown',
-            label: 'Resources',
-            position: 'left',
-            items: [
-            
-			  {
-                label: 'Apiculus User Guide',
-                href: '/PDFs/Apiculus_UserGuide.pdf',
-				target: '_blank',
-              },            
-            ],
-          },
+		  type: 'dropdown',
+		  label: 'Resources',
+		  position: 'left',
+		  items: [
+			{
+			  label: "Apiculus Administrator's Guide",
+			  href: '/PDFs/Apiculus_AdminGuide.pdf',
+			  target: '_blank',
+			},
+			{
+			  label: 'Apiculus User Guide',
+			  href: '/PDFs/Apiculus_UserGuide.pdf',
+			  target: '_blank',
+			},
+		  ],
+		},
 		   
 		  
 		  {
